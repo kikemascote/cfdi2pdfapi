@@ -23,7 +23,7 @@
     "mocha": "^4.0.1",
     "nodemon": "^1.18.11",
     "prettier": "^1.16.4",
-    "standard": "^10.0.3",
+    "standard": "^17.1.2",
     "supertest": "^3.0.0"
   },
   "dependencies": {
